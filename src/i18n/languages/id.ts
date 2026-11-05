@@ -2,6 +2,10 @@ import Key from "../i18nKey-runtime.mjs";
 import type { Translation } from "../translation.ts";
 
 export const id: Translation = {
+	[Key.navLinks]: "Tautan",
+	[Key.navPersonal]: "Ruang saya",
+	[Key.navOthers]: "Lainnya",
+
 	[Key.home]: "Beranda",
 	[Key.about]: "Tentang",
 	[Key.archive]: "Arsip",

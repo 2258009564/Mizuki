@@ -1,4 +1,7 @@
 enum I18nKey {
+	navLinks = "navLinks",
+	navPersonal = "navPersonal",
+	navOthers = "navOthers",
 	home = "home",
 	notFound = "notFound",
 	notFoundTitle = "notFoundTitle",

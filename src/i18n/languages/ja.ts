@@ -2,6 +2,10 @@ import Key from "../i18nKey-runtime.mjs";
 import type { Translation } from "../translation.ts";
 
 export const ja: Translation = {
+	[Key.navLinks]: "リンク",
+	[Key.navPersonal]: "マイページ",
+	[Key.navOthers]: "その他",
+
 	[Key.home]: "Home",
 	[Key.about]: "About",
 	[Key.archive]: "Archive",
