@@ -17,7 +17,7 @@ This is the llms.txt file for from alisa. It provides a machine-readable directo
 - [2026 ICPC 沈阳站游记](https://blog.alisa22580.com/posts/2026-icpcsy/): 流水账一篇
 - [一场幻梦](https://blog.alisa22580.com/posts/a-dream/): 希望我将来也不要留下遗憾。
 - [CFBetter 快速配置 AI 翻译（接入 DeepSeek V4 Flash）](https://blog.alisa22580.com/posts/cfbetter-deepseek-ai-translation/): 在 Codeforces Better 中接入 DeepSeek V4 Flash
-- [2026东北赛游记](https://blog.alisa22580.com/posts/2026-dbcpc/): 流水账一篇
+- [2026 ccpc 东北赛游记](https://blog.alisa22580.com/posts/2026-dbcpc/): 流水账一篇
 - [vscode 快速配置 g++](https://blog.alisa22580.com/posts/vscode-run-code-tutorial/): 可以作为 从 Dev-C++ / CodeBlocks 等 古老 IDE 过渡到 vscode 的快速替代方案
 - [蓝桥杯 C++ B 组省赛 A-H 题解（2026）](https://blog.alisa22580.com/posts/lanqiao-cpp-b-solutions/): 完整(?)复盘
 - [GKD：李跳跳的平替推荐](https://blog.alisa22580.com/posts/gkd-shizuku-usage-tutorial/): GKD 使用教程，以及一些 Root、Shizuku、ADB 相关的原理学习
