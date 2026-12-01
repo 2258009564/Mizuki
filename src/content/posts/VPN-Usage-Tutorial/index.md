@@ -7,6 +7,8 @@ tags: [Tutorial, VPN]
 category: Tutorial
 draft: false
 comment: true
+encrypted: true
+password: "167943"
 licenseName: "MIT"
 ---
 
