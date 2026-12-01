@@ -21,7 +21,6 @@ This is the llms.txt file for from alisa. It provides a machine-readable directo
 - [vscode 快速配置 g++](https://blog.alisa22580.com/posts/vscode-run-code-tutorial/): 可以作为 从 Dev-C++ / CodeBlocks 等 古老 IDE 过渡到 vscode 的快速替代方案
 - [蓝桥杯 C++ B 组省赛 A-H 题解（2026）](https://blog.alisa22580.com/posts/lanqiao-cpp-b-solutions/): 完整(?)复盘
 - [GKD：李跳跳的平替推荐](https://blog.alisa22580.com/posts/gkd-shizuku-usage-tutorial/): GKD 使用教程，以及一些 Root、Shizuku、ADB 相关的原理学习
-- [简短的 VPN 使用教程](https://blog.alisa22580.com/posts/vpn-usage-tutorial/): 内含丛雨云推荐（更适合二次元宝宝体质）
 - [SelectEcho 入门教程：从安装到第一次划词翻译](https://blog.alisa22580.com/posts/selectecho-getting-started/): 一篇给零基础用户的完整上手指南：安装、配置、实操、排错和进阶建议。
 - [test](https://blog.alisa22580.com/posts/test/): 这是一个测试文章，用于验证博客系统的功能是否正常。
 
