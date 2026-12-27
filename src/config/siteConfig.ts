@@ -26,6 +26,7 @@ export const siteConfig: SiteConfig = {
 		timeline: true, // 时间线页面开关
 		albums: true, // 相册页面开关
 		devices: false, // 设备页面开关
+		toolbox: false, // 常用软件/插件页面开关
 	},
 
 	// 顶栏标题配置
@@ -87,7 +88,7 @@ export const siteConfig: SiteConfig = {
 	},
 
 	// 标签样式配置
-		tagStyle: {
+	tagStyle: {
 		// 是否使用新样式（悬停高亮样式）还是旧样式（外框常亮样式）
 		useNewStyle: true,
 	},

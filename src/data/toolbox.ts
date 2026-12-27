@@ -76,8 +76,7 @@ export const toolboxData: ToolboxItem[] = [
 		id: "clash-verge-rev",
 		name: "Clash Verge Rev",
 		type: "software",
-		description:
-			"基于 Clash.Meta 内核的代理客户端，用于规则分流与网络调试。",
+		description: "基于 Clash.Meta 内核的代理客户端，用于规则分流与网络调试。",
 		platform: "Windows / macOS / Linux",
 		url: "https://www.clashverge.dev/",
 		icon: "https://www.clashverge.dev/assets/logo.png",
@@ -96,8 +95,7 @@ export const toolboxData: ToolboxItem[] = [
 		id: "gkd",
 		name: "GKD",
 		type: "software",
-		description:
-			"基于无障碍的 Android 自动点击工具，用于跳过常见开屏广告。",
+		description: "基于无障碍的 Android 自动点击工具，用于跳过常见开屏广告。",
 		platform: "Android",
 		url: "https://gkd.li/",
 		icon: "material-symbols:touch-app-rounded",

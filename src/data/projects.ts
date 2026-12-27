@@ -291,16 +291,12 @@ const mapRepoToProject = (repo: GitHubRepo): Project => {
 		category: classifyCategory(repo.language),
 		techStack: buildTechStack(repo),
 		status:
-			projectStatusOverrideMap.get(normalizeRepoName(repo.name)) ??
-			"completed",
+			projectStatusOverrideMap.get(normalizeRepoName(repo.name)) ?? "completed",
 		liveDemo: visitUrl,
 		sourceCode,
 		startDate,
 		endDate,
-		tags: [
-			repo.fork ? "Fork" : "Original",
-			`${repo.stargazers_count} Stars`,
-		],
+		tags: [repo.fork ? "Fork" : "Original", `${repo.stargazers_count} Stars`],
 		visitUrl,
 	};
 };
@@ -354,9 +350,7 @@ const fetchGitHubRepos = async (username: string): Promise<GitHubRepo[]> => {
 	);
 
 	if (!response.ok) {
-		throw new Error(
-			`GitHub API request failed with status ${response.status}`,
-		);
+		throw new Error(`GitHub API request failed with status ${response.status}`);
 	}
 
 	const repos = (await response.json()) as GitHubRepo[];
@@ -372,8 +366,7 @@ const buildProjectsFromRepos = (repos: GitHubRepo[], username: string) => {
 		.filter((repo) => !HIDE_FORK_PROJECTS || !repo.fork)
 		.sort(
 			(a, b) =>
-				new Date(b.updated_at).getTime() -
-				new Date(a.updated_at).getTime(),
+				new Date(b.updated_at).getTime() - new Date(a.updated_at).getTime(),
 		);
 
 	const projects = filteredRepos.map(mapRepoToProject);
@@ -411,9 +404,7 @@ export const projectsData: Project[] = await loadProjectsData();
 // 获取项目统计信息
 export const getProjectStats = () => {
 	const total = projectsData.length;
-	const completed = projectsData.filter(
-		(p) => p.status === "completed",
-	).length;
+	const completed = projectsData.filter((p) => p.status === "completed").length;
 	const inProgress = projectsData.filter(
 		(p) => p.status === "in-progress",
 	).length;
